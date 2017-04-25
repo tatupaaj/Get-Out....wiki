@@ -23,6 +23,7 @@ Käyttäjälle pääsääntöisesti käyttää buttoneita.
 
 ### Rakennekaavio
 
+Luokat Huone, Esine ja Avain. Huone luokka on pohja pelille, jossa on Esine ja Avain luokna ominaisuuksia.
 ![](https://github.com/tatupaaj/Get-Out.../blob/master/Vaatimusluokat.JPG)
 
 
