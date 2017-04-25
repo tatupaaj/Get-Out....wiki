@@ -17,7 +17,7 @@ Kohdeyleisönä toimii kaikki pelaavat henkilöt.
 
 Käytämme Visual studiota ja teemme UWP-sovelluksen ja kieliä joita käytämme ovat XAML ja C#.
 
-### Tulevat toimminnot käyytäjän näkökulmasta
+### Tulevat toimminnot käyttäjän näkökulmasta
 
 Käyttäjälle pääsääntöisesti käyttää buttoneita.
 
