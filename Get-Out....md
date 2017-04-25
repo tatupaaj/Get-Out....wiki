@@ -23,15 +23,24 @@ Käyttäjälle pääsääntöisesti käyttää buttoneita.
 
 ### Rakennekaavio
 
-
+![](https://github.com/tatupaaj/Get-Out.../blob/master/Vaatimusluokat.JPG)
 
 
 ### Työnjako
-
+| Viikko | Tehtävä | Suun (h) | Tote (h) | Vastuu |
+|:-:|:-:|:-:|:-:|:-:|
+| 8 | Ryhmä ja aihe | 1 | 1 | Kaikki |
+| 8 | Suunnittelu | 3 | 3 | Kaikki |
+| 8 | Mockup | 3 | 3 | Tatu |
+| 8 | Luokat | 1 | 2 | Ekaterina |
+| 9-10 | Graafinen toteutus | 8 | 12 | Kaikki |
+| 11-15 | Koodaus | 20 | 25 | Kaikki |
+| 15 | Testaus | 6 | 6 | Ekaterina |
+| 16 | Raportti | 3 | 3 | Tatu |
 
 
 ### Mockup
 
-
+[Avaa uuteen välilehteen](https://ninjamock.com/s/X65QJ)
 
 
