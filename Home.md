@@ -1,1 +1,4 @@
-Welcome to the Get-Out... wiki!
+
+
+
+[Vaatimusmäärittely](https://github.com/tatupaaj/Get-Out.../wiki/Get-Out...)
